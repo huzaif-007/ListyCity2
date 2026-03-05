@@ -39,7 +39,7 @@ android {
 dependencies {
     testImplementation("org.junit.jupiter:junit-jupiter:5.10.2")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
-
+    implementation(files("C:/Users/huzai/AppData/Local/Android/Sdk/platforms/android-34/android.jar"))
     implementation(libs.appcompat)
     implementation(libs.material)
     implementation(libs.activity)
